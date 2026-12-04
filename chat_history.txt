@@ -1,0 +1,38 @@
+IntelliBot: Hello! How can I help you?
+IntelliBot: Python is a programming language.
+IntelliBot: Goodbye! Have a nice day.
+IntelliBot: Sorry, I don't understand that.
+IntelliBot: Hello! How can I help you?
+IntelliBot: Python is a programming language.
+IntelliBot: Goodbye! Have a nice day.
+IntelliBot: Hello! How can I help you?
+IntelliBot: Python is a programming language.
+IntelliBot: Goodbye! Have a nice day.
+You: hello
+IntelliBot: Hello! How can I help you?
+You: what is python
+IntelliBot: Python is a programming language.
+You: bye
+IntelliBot: Goodbye! Have a nice day.
+You: hello
+IntelliBot: Hello! How can I help you?
+You: what is python
+IntelliBot: Python is a programming language.
+You: bye
+IntelliBot: Goodbye! Have a nice day.
+You: hello
+IntelliBot: Hello! How can I help you?
+You: what is python
+IntelliBot: Python is a programming language.
+You: what is ai
+IntelliBot: AI stands for Artificial Intelligence.
+You: what is sql
+IntelliBot: SQL is used to manage databases.
+You: bye
+IntelliBot: Goodbye! Have a nice day.
+You: what is python
+IntelliBot: Python is a programming language.
+You: what is sql
+IntelliBot: SQL is used to manage databases.
+You: what is database
+IntelliBot: Sorry, I don't understand that.
