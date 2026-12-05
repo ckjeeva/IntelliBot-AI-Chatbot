@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="IntelliBot - Your personal AI assistant">
+
+    <title>IntelliBot | AI Assistant</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+            <h2>✦ IntelliBot</h2>
+        </div>
+
+        <button type="button" id="new-chat" class="new-chat-button">
+            <span>＋</span>
+            <span>New Chat</span>
+        </button>
+
+        <!-- RECENT CHATS -->
+        <div class="recent-section">
+
+            <h3>Recent Chats</h3>
+
+            <div id="recent-chats">
+                <p>No conversation yet</p>
+            </div>
+
+        </div>
+
+        <div class="sidebar-footer">
+            <p>Powered by IntelliBot AI</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CHAT -->
+    <main class="chat-area">
+
+        <!-- HEADER -->
+        <header class="chat-header">
+
+            <div class="header-title">
+                <h2>IntelliBot AI Assistant</h2>
+                <p>Your intelligent AI companion</p>
+            </div>
+
+            <button
+                type="button"
+                id="theme-button"
+                class="theme-button">
+                ☀️ Light Mode
+            </button>
+
+        </header>
+
+
+        <!-- WELCOME SCREEN -->
+        <section class="welcome">
+
+            <div class="welcome-icon">✦</div>
+
+            <h1>Hello! How can I help you?</h1>
+
+            <p>
+                Ask questions, explore ideas, write code,
+                or upload documents to get started.
+            </p>
+
+        </section>
+
+
+        <!-- CHAT INPUT SECTION -->
+        <div class="input-section">
+
+            <!-- FILE PREVIEW -->
+            <div id="file-preview"></div>
+
+            <div class="input-area">
+
+                <!-- ATTACHMENT SECTION -->
+                <div class="attachment-container">
+
+                    <!-- PLUS BUTTON -->
+                    <button
+                        type="button"
+                        id="attach-button"
+                        class="attach-button"
+                        title="Add photos and files"
+                        aria-label="Add photos and files"
+                        aria-haspopup="true"
+                        aria-expanded="false">
+
+                        <span>＋</span>
+
+                    </button>
+
+
+                    <!-- ATTACHMENT POPUP -->
+                    <div
+                        id="attachment-menu"
+                        class="attachment-menu"
+                        role="menu">
+
+                        <button
+                            type="button"
+                            id="upload-files"
+                            class="attachment-option"
+                            role="menuitem">
+
+                            <span class="attachment-icon">📎</span>
+
+                            <span>Add photos and files</span>
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- FILE INPUT -->
+                    <input
+                        type="file"
+                        id="file-input"
+                        accept="image/jpeg,image/png,image/gif,image/webp,.pdf,.doc,.docx,.txt,.csv,.xlsx"
+                        multiple
+                        hidden>
+
+                </div>
+
+
+                <!-- MESSAGE INPUT -->
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Message IntelliBot..."
+                    autocomplete="off"
+                    aria-label="Type your message">
+
+
+                <!-- SEND BUTTON -->
+                <button
+                    type="button"
+                    id="send-button"
+                    class="send-button"
+                    aria-label="Send message">
+
+                    ↑
+
+                </button>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <p class="input-footer">
+                IntelliBot can make mistakes. Verify important information.
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- LOAD JAVASCRIPT -->
+<script src="./script.js" defer></script>
+
+</body>
+</html>
