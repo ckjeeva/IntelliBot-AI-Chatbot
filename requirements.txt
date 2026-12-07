@@ -1,5 +1,5 @@
 
 Flask
 requests
-mysql-connector-python
 gunicorn
+psycopy2-binary
